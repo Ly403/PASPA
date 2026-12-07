@@ -4,7 +4,7 @@
 >
 > 本仓库提供**两种训练范式**：
 > - **BLDTrainer**：块式因果自回归扩散（本项目主方法）
-> - **EmageTrainer**：全局非因果扩散 baseline（复现 [GlobalDiff](https://github.com/Human3DAIGC/GlobalDiff)）
+> - **EmageTrainer**：全局非因果扩散 baseline（复现 [GlobalDiff](https://github.com/Xiangyue-Zhang/GlobalDiff)）
 >
 > 本文以 BLDTrainer 为主线展开。EmageTrainer 的原理基本是去掉"块式因果"和 "KV-Cache 推理"两条，其余 (Flow Matching / SMPLX / 几何损失 / 6D 旋转 / 双流 hand-body / dual-CFG 等) 与 BLD 共用。
 
@@ -411,7 +411,7 @@ $$\hat{\epsilon} = (1 + s_a + s_h) \epsilon(a, h) - s_a \epsilon(\emptyset_a, h)
 
 ## 12. EmageTrainer (GlobalDiff 复现) 与 BLDTrainer 的差异
 
-复现 [GlobalDiff (AAAI'26)](https://github.com/Human3DAIGC/GlobalDiff) 时只需要把 BLD 的因果性 strip 掉：
+复现 [GlobalDiff (AAAI'26)](https://github.com/Xiangyue-Zhang/GlobalDiff) 时只需要把 BLD 的因果性 strip 掉：
 
 | 维度 | BLDTrainer (本项目主方法) | EmageTrainer (GlobalDiff 复现) |
 |---|---|---|

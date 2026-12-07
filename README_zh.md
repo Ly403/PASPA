@@ -312,7 +312,7 @@ tools/show/              TalkSHOW 契约检查与转换工具
 PASPA 基于以下公开项目开发。感谢这些项目的作者开放代码和模型。
 
 - [SANA](https://github.com/NVlabs/Sana)：作为流匹配训练的基础框架。
-- [GlobalDiff](https://github.com/Human3DAIGC/GlobalDiff)：用于 BEAT2 数据处理、全局旋转 FK 与损失组件、部分网络组件，以及预训练 audio-to-expression 权重。
+- [GlobalDiff](https://github.com/Xiangyue-Zhang/GlobalDiff)：用于 BEAT2 数据处理、全局旋转 FK 与损失组件、部分网络组件，以及预训练 audio-to-expression 权重。
 - [Flash Linear Attention](https://github.com/fla-org/flash-linear-attention)：提供 Gated DeltaNet 实现和 Triton kernel；本项目在此基础上扩展了 block-causal 执行。
 - [Self-Forcing](https://github.com/guandeh17/Self-Forcing)：作为自回归扩散推理流程的参考。
 - [SMPL-X](https://github.com/vchoutas/smplx)：提供参数化人体模型和 SMPL-X 表示。

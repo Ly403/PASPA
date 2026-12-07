@@ -313,7 +313,7 @@ For the design rationale, see [PRINCIPLES_zh.md](PRINCIPLES_zh.md).
 PASPA builds on the following public projects. We thank their authors for making the code and models available.
 
 - [SANA](https://github.com/NVlabs/Sana): base training framework for flow matching.
-- [GlobalDiff](https://github.com/Human3DAIGC/GlobalDiff): BEAT2 data processing, global-rotation FK and loss components, network components, and pretrained audio-to-expression weights.
+- [GlobalDiff](https://github.com/Xiangyue-Zhang/GlobalDiff): BEAT2 data processing, global-rotation FK and loss components, network components, and pretrained audio-to-expression weights.
 - [Flash Linear Attention](https://github.com/fla-org/flash-linear-attention): Gated DeltaNet implementation and Triton kernels, extended here for block-causal execution.
 - [Self-Forcing](https://github.com/guandeh17/Self-Forcing): reference for the autoregressive diffusion inference pipeline.
 - [SMPL-X](https://github.com/vchoutas/smplx): parametric human body model and SMPL-X representation.
