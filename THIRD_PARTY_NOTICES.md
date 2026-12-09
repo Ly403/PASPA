@@ -12,7 +12,7 @@ the paper's license appendix.
 | Project or asset | License or terms | Use in this repository |
 |---|---|---|
 | [SANA](https://github.com/NVlabs/Sana) | Apache-2.0 | Base flow-matching training framework |
-| [GlobalDiff](https://github.com/Human3DAIGC/GlobalDiff) | Apache-2.0 | BEAT2 data processing, FK/loss components, network components, and audio-to-expression weights |
+| [GlobalDiff](https://github.com/Xiangyue-Zhang/GlobalDiff) | Apache-2.0 | BEAT2 data processing, FK/loss components, network components, and audio-to-expression weights |
 | [Flash Linear Attention](https://github.com/fla-org/flash-linear-attention) | MIT | Gated DeltaNet implementation and Triton kernels extended for block-causal execution |
 | [Self-Forcing](https://github.com/guandeh17/Self-Forcing) | Apache-2.0 | Reference autoregressive diffusion inference pipeline |
 | [EMAGE / Character Policy](https://github.com/haiyangliu0/character-policy) | Apache-2.0 | BEAT2 assets and evaluation tools |
